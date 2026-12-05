@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WoohooLand Case Study — Amanda Dorotea</title>
+  <meta name="description" content="WoohooLand: 2.5D exploration puzzle game UI/UX design case study by Amanda Dorotea." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+Great+Primer&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="cs-page">
+  <main class="cs-canvas">
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- Top Back Button & Navigation -->
+    <header class="cs-topbar text-layer">
+      <a href="index.html" class="cs-back-btn" aria-label="Back to home">
+        <img src="assets/back-btn-circle.svg" alt="" class="cs-back-btn__circle" aria-hidden="true" />
+        <svg class="cs-back-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </a>
+
+      <nav class="cs-top-nav" aria-label="Site navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html" class="is-active">All projects</a>
+        <a href="about.html">About me</a>
+      </nav>
+    </header>
+
+    <!-- Giant Arch Hero -->
+    <section class="cs-hero-wrap" aria-label="Project overview">
+      <img src="assets/cs-cloud-left.svg" alt="" class="cs-cloud-left" aria-hidden="true" />
+      <img src="assets/cs-cloud-right.svg" alt="" class="cs-cloud-right" aria-hidden="true" />
+
+      <div class="cs-hero-arch">
+        <img src="assets/wing-logo.svg" alt="Amanda Dorotea wing logo" class="cs-hero-arch__logo" />
+        <p class="cs-hero-arch__eyebrow">Case Study 02 &middot; WoohooLand</p>
+        <h1 class="cs-hero-arch__headline">
+          Crafting a tactile 2.5D puzzle interface that guides players softly without spoiling the joy of discovery.
+        </h1>
+
+        <!-- Showcase Frame -->
+        <div class="cs-device-frame">
+          <div class="cs-device-screen">
+            <div class="cs-device-ui-top">
+              <span class="cs-device-pill">macOS &middot; Unity</span>
+              <span class="cs-device-pill">TestFlight Live</span>
+            </div>
+            <div class="cs-device-ui-center">
+              <h2>WoohooLand UI &amp; HUD</h2>
+              <p>Replace this frame with your hand-drawn Procreate UI assets and final Figma screens.</p>
+            </div>
+            <div class="cs-device-ui-bottom">
+              <span class="cs-device-tag">Miro Flows</span>
+              <span class="cs-device-tag">Procreate Art</span>
+              <span class="cs-device-tag">Figma Design System</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Metadata Grid -->
+        <div class="cs-meta-grid">
+          <div class="cs-meta-col-left">
+            <div class="cs-meta-cell">
+              <h2 class="cs-meta-label">Product</h2>
+              <p class="cs-meta-value">
+                WoohooLand is a 2.5D exploration puzzle game built by six teammates at the Apple Developer Academy. Built natively for macOS in Unity and currently live on TestFlight ahead of an App Store launch target next year.
+              </p>
+            </div>
+            <div class="cs-meta-cell">
+              <h2 class="cs-meta-label">Scope</h2>
+              <p class="cs-meta-value">
+                Joined ideation and puzzle design from day one, shaped environment layout inside Unity, mapped full game user flows in Miro, built wireframes and a Figma design system, hand-drew UI assets in Procreate, and iterated through playtesting.
+              </p>
+            </div>
+          </div>
+
+          <div class="cs-meta-col-right">
+            <div class="cs-meta-cell">
+              <h2 class="cs-meta-label">Platform</h2>
+              <p class="cs-meta-value">macOS (Unity) &middot; Future iPad &amp; iPhone</p>
+            </div>
+            <div class="cs-meta-cell">
+              <h2 class="cs-meta-label">Duration</h2>
+              <p class="cs-meta-value">2 months (3 weeks active UI/UX)</p>
+            </div>
+            <div class="cs-meta-cell">
+              <h2 class="cs-meta-label">Role</h2>
+              <p class="cs-meta-value">Lead UI/UX Designer (Team of 6)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upper Cream Narrative Section -->
+    <section class="cs-body" aria-label="Context and process">
+      <div class="cs-visual-block">
+        <div class="cs-visual-block__content">
+          <span class="cs-visual-block__tag">Visual Slot 01 &middot; Miro User Flows</span>
+          <h3 class="cs-visual-block__title">End-to-End Game Flow &amp; State Architecture</h3>
+          <p class="cs-visual-block__desc">
+            Insert your Miro flowchart mapping Main Menu, Loading, Gameplay, Settings, Saving, Confirmation, Objective Completion, and Tutorial interactions.
+          </p>
+          <div class="cs-flow-strip">
+            <span class="cs-flow-node">Main Menu</span>
+            <span class="cs-flow-arrow">&rarr;</span>
+            <span class="cs-flow-node">Loading</span>
+            <span class="cs-flow-arrow">&rarr;</span>
+            <span class="cs-flow-node">Tutorial &amp; HUD</span>
+            <span class="cs-flow-arrow">&rarr;</span>
+            <span class="cs-flow-node">Settings / Save</span>
+            <span class="cs-flow-arrow">&rarr;</span>
+            <span class="cs-flow-node">Objective Complete</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="cs-pullquote">
+        &#8220;Too much guidance removes the reward of solving; too little loses the player.&#8221;
+      </p>
+
+      <div class="cs-story-group">
+        <article class="cs-story-row">
+          <h3 class="cs-story-kicker">CONTEXT</h3>
+          <h4 class="cs-story-lead">
+            Three weeks to craft every screen and a cohesive visual UI language from scratch.
+          </h4>
+          <p class="cs-story-copy">
+            Following a month of ideation and puzzle design, I had three weeks to design the main menu, saved game, settings, HUD, tutorial, dialogue boxes, pause, credits, and objective completion screens, followed by a final week of polish and exhibition prep.
+          </p>
+        </article>
+
+        <article class="cs-story-row">
+          <h3 class="cs-story-kicker">PROBLEM</h3>
+          <h4 class="cs-story-lead">
+            Teaching puzzle mechanics through an interface that never overwhelms or hand-holds.
+          </h4>
+          <p class="cs-story-copy">
+            In an exploration puzzle game, discovery is the core mechanic. The HUD and tutorial had to feel supportive and readable mid-gameplay while blending seamlessly with the existing 2.5D illustration style.
+          </p>
+        </article>
+
+        <article class="cs-story-row">
+          <h3 class="cs-story-kicker">GOAL</h3>
+          <h4 class="cs-story-lead">
+            Establish an intuitive, world-native interface backed by a clear design system.
+          </h4>
+          <p class="cs-story-copy">
+            Unify gameplay flows, readability rules, and hand-drawn UI components across every screen, while keeping implementation specs precise enough for developers working inside Unity.
+          </p>
+        </article>
+      </div>
+
+      <div class="cs-visual-block">
+        <div class="cs-visual-block__content">
+          <span class="cs-visual-block__tag">Visual Slot 02 &middot; Illustration &rarr; UI</span>
+          <h3 class="cs-visual-block__title">Procreate Assets &amp; Figma Design System</h3>
+          <p class="cs-visual-block__desc">
+            Show your illustration references side by side with the Procreate UI elements and Figma design system components (buttons, displays, typography scale).
+          </p>
+        </div>
+      </div>
+
+      <p class="cs-pullquote">
+        &#8220;Every menu and HUD element needed to feel like it belonged inside WoohooLand.&#8221;
+      </p>
+
+      <div class="cs-story-group">
+        <article class="cs-story-row">
+          <h3 class="cs-story-kicker">INITIAL IDEATION</h3>
+          <h4 class="cs-story-lead">
+            From game flows in Miro and Unity environment layout to Figma wireframes.
+          </h4>
+          <p class="cs-story-copy">
+            I started by mapping all screens and player button interactions in Miro, then built low-fidelity wireframes in Figma to test hierarchy. I also stepped into Unity to refine the final environment layout so visuals actively supported puzzle clarity.
+          </p>
+        </article>
+
+        <article class="cs-story-row">
+          <h3 class="cs-story-kicker">CRAFT &amp; HANDOFF</h3>
+          <h4 class="cs-story-lead">
+            Hand-drawn visuals in Procreate, assembled into a strict Figma system.
+          </h4>
+          <p class="cs-story-copy">
+            Using the world&#8217;s illustration palette and game UI references for layout, I hand-drew UI assets in Procreate and composed the final hi-fidelity screens in Figma. Once implemented in Unity, I audited text rendering against the design system and requested font-size corrections until every screen matched spec.
+          </p>
+        </article>
+
+        <article class="cs-story-row">
+          <h3 class="cs-story-kicker">THE TURNING POINT</h3>
+          <h4 class="cs-story-lead">
+            Why were playtesters missing the HUD objective section?
+          </h4>
+          <p class="cs-story-copy">
+            During playtesting, some players overlooked the objective area. After benchmarking other games, I confirmed our placement followed standard genre conventions. Discussing this with our mentor reframed the issue completely: it was not placement, it was genre familiarity. Rather than relocating the HUD, I bridged that gap through the contextual tutorial.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Lower Crimson Glow Zone -->
+    <section class="cs-crimson-zone" aria-label="Key decisions and outcomes">
+      <div class="grain-overlay grain-overlay--crimson" aria-hidden="true"></div>
+
+      <div class="cs-crimson-inner">
+        <div class="cs-visual-block">
+        <div class="cs-visual-block__content">
+          <span class="cs-visual-block__tag">Visual Slot 03 &middot; HUD Iterations &amp; Line Rule</span>
+          <h3 class="cs-visual-block__title">HUD Safe Zones &amp; Before/After Line Length</h3>
+          <p class="cs-visual-block__desc">
+            Pair this section with your early vs. final HUD iterations (showing the clear bottom thumb zone) and a before/after example of the 5&ndash;7 word line rule.
+          </p>
+        </div>
+      </div>
+
+      <p class="cs-pullquote">
+        &#8220;No line of in-game text exceeds 5 to 7 words, reducing reading friction during play.&#8221;
+      </p>
+
+      <div class="cs-story-group">
+        <article class="cs-story-row">
+          <h3 class="cs-story-kicker">KEY DECISION 01</h3>
+          <h4 class="cs-story-lead">
+            Enforcing the 5&ndash;7 word line rule across every dialogue, menu, and prompt.
+          </h4>
+          <p class="cs-story-copy">
+            Any line exceeding five to seven words breaks cleanly onto the next line. Short lines lower cognitive load when players read while exploring. Communicating and enforcing this rule with developers required persistent documentation and follow-up.
+          </p>
+        </article>
+
+        <article class="cs-story-row">
+          <h3 class="cs-story-kicker">KEY DECISION 02</h3>
+          <h4 class="cs-story-lead">
+            Keeping the bottom HUD clear in anticipation of iPad and iPhone expansion.
+          </h4>
+          <p class="cs-story-copy">
+            Although built first for macOS, the team plans to bring WoohooLand to touch devices. I intentionally left the bottom zone clear of HUD elements so thumbs have unobstructed space later, keeping the desktop layout cleaner today without requiring a future rebuild.
+          </p>
+        </article>
+
+        <article class="cs-story-row">
+          <h3 class="cs-story-kicker">KEY DECISION 03</h3>
+          <h4 class="cs-story-lead">
+            Contextual step-by-step tutorials and discoverable custom controls.
+          </h4>
+          <p class="cs-story-copy">
+            Instead of an upfront walkthrough dump, tutorial cues appear only at the moment of interaction before stepping back. When playtesters found default navigation keys unusual, clear control remapping inside Settings gave players full customization without disrupting others.
+          </p>
+        </article>
+      </div>
+
+      <div class="cs-visual-block">
+        <div class="cs-visual-block__content">
+          <span class="cs-visual-block__tag">Visual Slot 04 &middot; Settings &amp; Exhibition</span>
+          <h3 class="cs-visual-block__title">Live Playtesting with Six MacBooks &amp; Queues</h3>
+          <p class="cs-visual-block__desc">
+            Include an annotated screenshot of the Settings screen alongside photos of players testing WoohooLand at the Academy exhibition.
+          </p>
+        </div>
+      </div>
+
+      <p class="cs-pullquote">
+        &#8220;Six MacBooks ran continuously at the exhibition, with a steady queue waiting to play.&#8221;
+      </p>
+
+      <div class="cs-story-group">
+        <article class="cs-story-row">
+          <h3 class="cs-story-kicker">OUTCOMES</h3>
+          <h4 class="cs-story-lead">
+            Strong exhibition engagement and clear insights for the next release.
+          </h4>
+          <p class="cs-story-copy">
+            Players queued throughout the exhibition across six live MacBook stations. Playtesting validated the visual world and core exploration loop while surfacing two actionable insights: making control customization even easier to discover, and addressing puzzle difficulty for newer players.
+          </p>
+        </article>
+
+        <article class="cs-story-row">
+          <h3 class="cs-story-kicker">REFLECTIONS</h3>
+          <h4 class="cs-story-lead">
+            Designing a progressive hint flow without giving away the answer.
+          </h4>
+          <p class="cs-story-copy">
+            Given more time, my top priority would be designing the hint system UX: defining when hints trigger, what level of clue they reveal, and how copy tone supports players without making them feel like they gave up. This project taught me that game UI must serve the emotional rhythm of play while relying on crystal-clear developer communication.
+          </p>
+        </article>
+      </div>
+
+        <div class="cs-next-bar">
+          <a href="index.html" class="cs-next-home">&larr; Back to Home</a>
+          <a href="kunang.html" class="cs-next-link">Previous Case Study: Kunang &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

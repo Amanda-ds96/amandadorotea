@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amanda Dorotea — Product &amp; UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Amanda Dorotea, Product &amp; UI/UX Designer. Explore featured works including Kunang and WoohooLand." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+Great+Primer&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="home-page">
+  <main class="home-stage">
+    <!-- Unified paper grain over sky & house surfaces, strictly below text (z-index: 4) -->
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- ================================================================
+         SKY HERO: Desktop - 1 transitions after short delay to Desktop - 3
+         ================================================================ -->
+    <section id="sky-hero" class="sky-hero" aria-label="Introduction">
+      <!-- Background clouds (below grain) -->
+      <img src="assets/cloud-left.svg" alt="" class="sky-hero__cloud-left" aria-hidden="true" />
+      <img src="assets/cloud-right.svg" alt="" class="sky-hero__cloud-right" aria-hidden="true" />
+
+      <!-- Winged emblem (animates from Desktop - 1 center to Desktop - 3 top) -->
+      <button id="wing-toggle" class="hero-wing-btn" type="button" title="Replay intro animation" aria-label="Amanda Dorotea emblem — click to replay intro">
+        <img src="assets/wing-logo.svg" alt="Amanda Dorotea wing logo" />
+      </button>
+
+      <!-- Desktop - 1: Initial greeting -->
+      <div class="hero-intro text-layer">
+        <h1 class="hero-intro__text">
+          Hi, welcome to my<span class="hero-intro__accent">story</span>
+        </h1>
+      </div>
+
+      <!-- Desktop - 3: Delayed statement -->
+      <div class="hero-statement text-layer">
+        <p>
+          Driven by curiosity, I question, observe, explore, and connect ideas. It&#8217;s how I make sense of the world and approach the things I create.
+        </p>
+      </div>
+
+      <a href="#featured-works" class="scroll-cue text-layer">Explore works &darr;</a>
+    </section>
+
+    <!-- ================================================================
+         HOUSE SECTION: Featured Works & 3-Bar Navigation
+         ================================================================ -->
+    <section id="featured-works" class="house-section" aria-label="Featured Works">
+      <!-- House architecture illustrations (below grain) -->
+      <div class="house-cream-fill" aria-hidden="true"></div>
+      <img src="assets/house-wall.svg" alt="" class="house-wall-svg" aria-hidden="true" />
+      <img src="assets/house-roof.svg" alt="" class="house-roof-svg" aria-hidden="true" />
+
+      <!-- Bird arch detail under gable peak -->
+      <div class="bird-arch" id="bird-arch">
+        <img src="assets/arch-window.svg" alt="" class="bird-arch__window" aria-hidden="true" />
+        <img src="assets/bird-dot.svg" alt="" class="bird-arch__dot" aria-hidden="true" />
+
+        <button
+          type="button"
+          id="bird-trigger"
+          class="bird-trigger"
+          aria-expanded="false"
+          aria-describedby="kingfisher-card"
+          aria-label="The Kingfisher — hover or tap to read"
+        >
+          <img src="assets/bird.svg" alt="" class="bird-trigger__shadow" aria-hidden="true" />
+          <img src="assets/bird-coloured.svg" alt="Coloured kingfisher illustration" class="bird-trigger__coloured" />
+        </button>
+
+        <div id="kingfisher-card" class="kingfisher-card" role="tooltip">
+          <div class="kingfisher-card__body">
+            <p class="kingfisher-card__title">The Kingfisher</p>
+            <p class="kingfisher-card__copy">
+              Patient and observant, the kingfisher knows when to wait and when to dive. I bring the same instinct to design: questioning, exploring, and acting with intention.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="featured-heading text-layer">Featured Works</h2>
+
+      <div class="house-interior">
+        <!-- Arch 1: Kunang (swap src with your cover image e.g. assets/kunang-cover.jpg) -->
+        <a href="kunang.html" class="arch-card" aria-label="Read Kunang case study">
+          <img src="assets/card-kunang.svg" alt="" class="arch-card__bg" aria-hidden="true" />
+          <div class="arch-card__meta">
+            <span class="arch-card__badge">UX Research &amp; Prototype</span>
+            <h3 class="arch-card__title">Kunang</h3>
+            <p class="arch-card__sub">Mental health helpline triage system for iOS &amp; iPadOS</p>
+            <span class="arch-card__cta">Read case study &rarr;</span>
+          </div>
+        </a>
+
+        <!-- Arch 2: WoohooLand (swap src with your cover image e.g. assets/woohooland-cover.jpg) -->
+        <a href="woohooland.html" class="arch-card" aria-label="Read WoohooLand case study">
+          <img src="assets/card-woohooland.svg" alt="" class="arch-card__bg" aria-hidden="true" />
+          <div class="arch-card__meta">
+            <span class="arch-card__badge">Lead UI/UX Design</span>
+            <h3 class="arch-card__title">WoohooLand</h3>
+            <p class="arch-card__sub">2.5D exploration puzzle game built in Unity</p>
+            <span class="arch-card__cta">Read case study &rarr;</span>
+          </div>
+        </a>
+
+        <!-- Arch 3: All Projects Archive (swap src with your cover image) -->
+        <a href="projects.html" class="arch-card" aria-label="Browse all projects">
+          <img src="assets/card-more.svg" alt="" class="arch-card__bg" aria-hidden="true" />
+          <div class="arch-card__meta">
+            <span class="arch-card__badge">Brand &amp; Digital Design</span>
+            <h3 class="arch-card__title">More Works</h3>
+            <p class="arch-card__sub">Explore brand identity &amp; digital design projects</p>
+            <span class="arch-card__cta">All projects &rarr;</span>
+          </div>
+        </a>
+
+        <!-- 3 Red Navigation Bars -->
+        <nav class="house-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-plank is-active" aria-current="page">
+            <img src="assets/nav-bar-1.svg" alt="" class="nav-plank__bg" aria-hidden="true" />
+            <span class="nav-plank__label">Home</span>
+          </a>
+          <a href="projects.html" class="nav-plank">
+            <img src="assets/nav-bar-2.svg" alt="" class="nav-plank__bg" aria-hidden="true" />
+            <span class="nav-plank__label">All projects</span>
+          </a>
+          <a href="about.html" class="nav-plank">
+            <img src="assets/nav-bar-3.svg" alt="" class="nav-plank__bg" aria-hidden="true" />
+            <span class="nav-plank__label">About me</span>
+          </a>
+        </nav>
+      </div>
+
+      <footer class="site-footer text-layer">
+        <span>&copy; 2026 Amanda Dorotea &middot; Tabanan, Bali</span>
+        <div class="site-footer__links">
+          <a href="mailto:find.amanda.ds@gmail.com">find.amanda.ds@gmail.com</a>
+          <a href="https://www.linkedin.com/in/amanda-d-64360884/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
