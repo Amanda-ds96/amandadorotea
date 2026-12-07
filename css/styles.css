@@ -747,8 +747,8 @@ img {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: clamp(54px, 5.76vw, 83px);
-  height: clamp(54px, 5.76vw, 83px);
+  width: clamp(40px, 3.2vw, 48px);
+  height: clamp(40px, 3.2vw, 48px);
   transition: transform 0.25s ease;
 }
 
@@ -765,8 +765,8 @@ img {
 .cs-back-btn__icon {
   position: relative;
   z-index: 10;
-  width: 34%;
-  height: 34%;
+  width: 44%;
+  height: 44%;
   color: var(--bg-cream);
 }
 
@@ -800,7 +800,7 @@ img {
 .cs-hero-wrap {
   position: relative;
   max-width: 1440px;
-  margin: clamp(-36px, -4vw, -60px) auto 0;
+  margin: clamp(-24px, -2.5vw, -36px) auto 0;
   padding: 0 clamp(12px, 2.36vw, 35px);
 }
 
