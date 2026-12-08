@@ -127,7 +127,7 @@
       }
     });
 
-    // Touch swipe support
+    // Touch & mouse click-to-drag support
     let touchStartX = 0;
     track.addEventListener('touchstart', function (e) {
       touchStartX = e.changedTouches[0].clientX;
@@ -138,6 +138,43 @@
         goTo(dx < 0 ? current + 1 : current - 1);
       }
     }, { passive: true });
+
+    let isDragging = false;
+    let dragStartX = 0;
+    let dragDeltaX = 0;
+
+    track.addEventListener('dragstart', function (e) {
+      e.preventDefault();
+    });
+
+    track.addEventListener('mousedown', function (e) {
+      if (e.button !== 0) return;
+      isDragging = true;
+      dragStartX = e.clientX;
+      dragDeltaX = 0;
+      track.classList.add('is-dragging');
+    });
+
+    window.addEventListener('mousemove', function (e) {
+      if (!isDragging) return;
+      dragDeltaX = e.clientX - dragStartX;
+      track.style.transform = 'translateX(calc(-' + (current * 100) + '% + ' + dragDeltaX + 'px))';
+    });
+
+    function endMouseDrag() {
+      if (!isDragging) return;
+      isDragging = false;
+      track.classList.remove('is-dragging');
+      if (Math.abs(dragDeltaX) > 40) {
+        goTo(dragDeltaX < 0 ? current + 1 : current - 1);
+      } else {
+        goTo(current);
+      }
+      dragDeltaX = 0;
+    }
+
+    window.addEventListener('mouseup', endMouseDrag);
+    window.addEventListener('blur', endMouseDrag);
 
     goTo(0);
   });
