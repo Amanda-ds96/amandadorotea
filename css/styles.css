@@ -1602,6 +1602,44 @@ img {
   padding: clamp(24px, 3vw, 40px) clamp(18px, 2.6vw, 34px);
 }
 
+.kunang-prog-node-green {
+  fill: #b4f5cd;
+  stroke: #4d4743;
+  stroke-width: 1.25;
+}
+
+.kunang-prog-node-pink {
+  fill: #fbc6c6;
+  stroke: #8c1b23;
+  stroke-width: 1.25;
+}
+
+.kunang-prog-node-gray {
+  fill: #e5e4e2;
+  stroke: #4d4743;
+  stroke-width: 1.25;
+}
+
+.kunang-prog-sticky {
+  fill: #fef4a0;
+  stroke: #dfd372;
+  stroke-width: 1;
+}
+
+.kunang-prog-label {
+  font-size: 13.5px;
+  font-weight: 600;
+  fill: #24211f;
+  font-family: var(--font-sans);
+}
+
+.kunang-prog-sticky-label {
+  font-size: 14.5px;
+  font-weight: 600;
+  fill: #24211f;
+  font-family: var(--font-sans);
+}
+
 .kunang-flow {
   display: flex;
   flex-direction: column;
