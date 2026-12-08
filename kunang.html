@@ -259,13 +259,43 @@
         </article>
       </div>
 
-      <div class="cs-visual-block">
-        <div class="cs-visual-block__content">
-          <span class="cs-visual-block__tag">Visual Slot 04 &middot; Exhibition Demo</span>
-          <h3 class="cs-visual-block__title">Live TestFlight Demo at the Academy Exhibition</h3>
-          <p class="cs-visual-block__desc">
-            Add exhibition photos or short screen recordings showing visitors texting the connected WhatsApp Business account and seeing live triage updates.
-          </p>
+      <div class="cs-media-showcase cs-carousel" data-carousel tabindex="0" aria-label="Kunang exhibition demo carousel">
+        <div class="cs-media-showcase__header">
+          <div>
+            <span class="cs-media-showcase__tag">Visual Slot 04 &middot; Exhibition Demo</span>
+            <h3 class="cs-media-showcase__title" style="margin-top: 8px;">Live TestFlight Demo at the Academy Exhibition</h3>
+          </div>
+          <span class="cs-carousel__counter" data-carousel-counter>1 / 2</span>
+        </div>
+
+        <div class="cs-carousel__stage">
+          <button type="button" class="cs-carousel__btn cs-carousel__btn--prev" data-carousel-prev aria-label="Previous slide">&lsaquo;</button>
+          <button type="button" class="cs-carousel__btn cs-carousel__btn--next" data-carousel-next aria-label="Next slide">&rsaquo;</button>
+
+          <div class="cs-carousel__viewport">
+            <div class="cs-carousel__track">
+              <figure class="cs-carousel__slide">
+                <div class="cs-carousel__img-wrap cs-carousel__img-wrap--pair">
+                  <img src="assets/portfolio/kunang-slot4-1.jpg" alt="Explaining the Kunang triage prototype to an exhibition visitor next to the iPad station" class="cs-carousel__img" />
+                  <img src="assets/portfolio/kunang-slot4-2.jpg" alt="Guests examining the Kunang Workspace flow screens and laptop station at the Academy exhibition" class="cs-carousel__img" />
+                </div>
+                <figcaption class="cs-carousel__caption">Walking exhibition visitors through the Kunang Workspace flow and live TestFlight demo</figcaption>
+              </figure>
+
+              <figure class="cs-carousel__slide">
+                <div class="cs-carousel__img-wrap cs-carousel__img-wrap--pair">
+                  <img src="assets/portfolio/kunang-slot4-3.jpg" alt="Demonstrating Kunang iPad and laptop triage workflow to visiting guests" class="cs-carousel__img" />
+                  <img src="assets/portfolio/kunang-slot4-4.jpg" alt="Smiling at the Kunang exhibition booth next to the connected iPad and laptop demo" class="cs-carousel__img" />
+                </div>
+                <figcaption class="cs-carousel__caption">Hands-on live WhatsApp triage demonstrations with exhibition guests at the Kunang booth</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="cs-carousel__dots" role="tablist" aria-label="Choose slide">
+          <button type="button" class="cs-carousel__dot is-active" role="tab" aria-label="Slide 1: Kunang booth walkthrough" aria-selected="true"></button>
+          <button type="button" class="cs-carousel__dot" role="tab" aria-label="Slide 2: Hands-on iPad demo" aria-selected="false"></button>
         </div>
       </div>
 
@@ -302,5 +332,7 @@
       </div>
     </section>
   </main>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
