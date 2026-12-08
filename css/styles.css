@@ -1398,6 +1398,12 @@ img {
   padding: 8px;
 }
 
+.cs-gallery__img--landscape {
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
 .cs-gallery__caption {
   font-size: 14px;
   color: var(--ink-muted);
