@@ -1514,6 +1514,71 @@ img {
   overflow: hidden;
 }
 
+.cs-carousel__flow-wrap {
+  width: 100%;
+  aspect-ratio: 1280 / 470;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(18px, 2.2vw, 28px) clamp(54px, 5.2vw, 72px);
+  overflow: hidden;
+}
+
+.cs-flow-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+  font-family: var(--font-sans);
+}
+
+.cs-flow-svg text {
+  fill: #24211f;
+  font-family: var(--font-sans);
+}
+
+.cs-flow-node-rect {
+  fill: #ffffff;
+  stroke: #4d4743;
+  stroke-width: 1.25;
+}
+
+.cs-flow-diamond {
+  fill: #fff6ea;
+  stroke: #8c1b23;
+  stroke-width: 1.35;
+}
+
+.cs-flow-pill {
+  fill: #fdf2f3;
+  stroke: #8c1b23;
+  stroke-width: 1.35;
+}
+
+.cs-flow-line {
+  fill: none;
+  stroke: #5c5550;
+  stroke-width: 1.25;
+}
+
+.cs-flow-label {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.cs-flow-sublabel {
+  font-size: 10.2px;
+  font-weight: 400;
+  fill: #4f4945;
+}
+
+.cs-flow-quote {
+  font-size: 9.8px;
+  font-weight: 500;
+  fill: #6e3b3f;
+}
+
 .cs-carousel__img {
   width: 100%;
   height: 100%;
