@@ -147,21 +147,166 @@
         </article>
       </div>
 
-      <div class="cs-visual-block">
-        <div class="cs-visual-block__content">
-          <span class="cs-visual-block__tag">Visual Slot 02 &middot; Miro Flow &amp; Mid-Fi Screens</span>
-          <h3 class="cs-visual-block__title">Automated Intake &amp; Triage Architecture</h3>
-          <p class="cs-visual-block__desc">
-            Place your Miro user flow diagram and Figma mid-fidelity wireframes here to show the shift from generic CRM to structured triage.
-          </p>
-          <div class="cs-flow-strip">
-            <span class="cs-flow-node">Client Messages WA</span>
-            <span class="cs-flow-arrow">&rarr;</span>
-            <span class="cs-flow-node">Safety &amp; Context Check</span>
-            <span class="cs-flow-arrow">&rarr;</span>
-            <span class="cs-flow-node">Tailored Resources Sent</span>
-            <span class="cs-flow-arrow">&rarr;</span>
-            <span class="cs-flow-node">Keyword Priority Queue</span>
+      <div class="cs-media-showcase" aria-label="Kunang automated intake and priority triage flowchart">
+        <div class="cs-media-showcase__header">
+          <div>
+            <span class="cs-media-showcase__tag">Visual Slot 02 &middot; Miro Triage Architecture</span>
+            <h3 class="cs-media-showcase__title" style="margin-top: 8px;">Automated Intake &amp; 5-Tier Priority Flow</h3>
+          </div>
+        </div>
+
+        <div class="kunang-flow-board">
+          <div class="kunang-flow">
+            <!-- Stage 1 -->
+            <div class="kunang-flow-row">
+              <div class="kunang-flow-center">
+                <div class="kunang-flow-node kunang-flow-node--start">Message Received</div>
+                <div class="kunang-flow-arrow" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <!-- Stage 2 -->
+            <div class="kunang-flow-row">
+              <div class="kunang-flow-center">
+                <div class="kunang-flow-node">Goes into APP</div>
+                <div class="kunang-flow-arrow kunang-flow-arrow--tall" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <!-- Stage 3 -->
+            <div class="kunang-flow-row">
+              <div class="kunang-flow-center">
+                <div class="kunang-flow-node">Automated Reply</div>
+                <div class="kunang-flow-arrow kunang-flow-arrow--tall" aria-hidden="true"></div>
+              </div>
+              <aside class="kunang-flow-note" aria-label="Automated Reply details">
+                <p class="kunang-flow-note__title">Set expectations before a person enters the queue</p>
+                <p class="kunang-flow-note__lead">Use an immediate, compassionate reply that states:</p>
+                <ul>
+                  <li>Current operating hours</li>
+                  <li>Expected response time</li>
+                  <li>BISA provides emotional support, not emergency services</li>
+                  <li>Emergency options for immediate danger</li>
+                  <li>A link to practical self-help resources</li>
+                </ul>
+              </aside>
+            </div>
+
+            <!-- Stage 4 -->
+            <div class="kunang-flow-row">
+              <div class="kunang-flow-center">
+                <div class="kunang-flow-node">Automated Intake</div>
+                <div class="kunang-flow-arrow kunang-flow-arrow--tall" aria-hidden="true"></div>
+              </div>
+              <aside class="kunang-flow-note" aria-label="Automated Intake fields">
+                <p class="kunang-flow-note__title">Before a case enters the human queue, collect only:</p>
+                <ul>
+                  <li>Are you currently in immediate danger? Yes / No / Not sure</li>
+                  <li>City or regency</li>
+                  <li>Preferred language</li>
+                  <li>
+                    What support do you need today?
+                    <ul>
+                      <li>Someone to talk to</li>
+                      <li>Anxiety/panic</li>
+                      <li>Addiction</li>
+                      <li>Self-harm or suicidal thoughts</li>
+                      <li>Referral to professional help</li>
+                      <li>Other</li>
+                    </ul>
+                  </li>
+                </ul>
+              </aside>
+            </div>
+
+            <!-- Stage 5 -->
+            <div class="kunang-flow-row">
+              <div class="kunang-flow-center">
+                <div class="kunang-flow-node">Automated Waiting Message</div>
+                <div class="kunang-flow-arrow kunang-flow-arrow--tall" aria-hidden="true"></div>
+              </div>
+              <aside class="kunang-flow-note" aria-label="Automated Waiting Message resources">
+                <p class="kunang-flow-note__title">After intake, offer tailored resources while the person waits:</p>
+                <ul>
+                  <li>Grounding steps for panic</li>
+                  <li>Safety-plan starter</li>
+                  <li>Information on how to support a friend</li>
+                  <li>Local referrals</li>
+                  <li>Recovery/addiction and community-program information</li>
+                  <li>Clear &#8220;what to expect from BISA&#8221; guidance</li>
+                </ul>
+                <p class="kunang-flow-note__quote">
+                  It should say: &#8220;You do not have to deal with this alone. A volunteer will review your request.&#8221; Do not make it feel like a rejection.
+                </p>
+              </aside>
+            </div>
+
+            <!-- Stage 6: 5-Priority Hub -->
+            <div class="kunang-flow-row">
+              <div class="kunang-flow-center">
+                <div class="kunang-flow-node kunang-flow-node--hub">
+                  Messages Automatically Categorized into 5 Priorities
+                </div>
+              </div>
+            </div>
+
+            <div class="kunang-flow-trunk" aria-hidden="true"></div>
+
+            <!-- Branching 5 Priority Columns -->
+            <div class="kunang-branch-grid">
+              <div class="kunang-branch-col">
+                <div class="kunang-branch-stem" aria-hidden="true"></div>
+                <div class="kunang-branch-card kunang-branch-card--p1">Priority 1</div>
+                <div class="kunang-branch-detail">
+                  <p class="kunang-branch-detail__title">Self-harm / Suicidal Thoughts</p>
+                  <ul>
+                    <li>Immediate notification to volunteers/listeners</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="kunang-branch-col">
+                <div class="kunang-branch-stem" aria-hidden="true"></div>
+                <div class="kunang-branch-card kunang-branch-card--p2">Priority 2</div>
+                <div class="kunang-branch-detail">
+                  <p class="kunang-branch-detail__title">Anxiety / Panic Attack / Addiction</p>
+                  <ul>
+                    <li>Admin/volunteer reply to message with intention to contain the anxiety/panic</li>
+                    <li>Set up session on the closest available schedule</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="kunang-branch-col">
+                <div class="kunang-branch-stem" aria-hidden="true"></div>
+                <div class="kunang-branch-card">Priority 3</div>
+                <div class="kunang-branch-detail">
+                  <p class="kunang-branch-detail__title">Someone to talk to</p>
+                  <ul>
+                    <li>Assign to an available volunteer and offer available time schedule for a session</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="kunang-branch-col">
+                <div class="kunang-branch-stem" aria-hidden="true"></div>
+                <div class="kunang-branch-card">Priority 4</div>
+                <div class="kunang-branch-detail">
+                  <p class="kunang-branch-detail__title">Information seeking</p>
+                  <ul>
+                    <li>Reply the message directly</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="kunang-branch-col">
+                <div class="kunang-branch-stem" aria-hidden="true"></div>
+                <div class="kunang-branch-card">Other</div>
+                <div class="kunang-branch-detail">
+                  <p class="kunang-branch-detail__title">Further human review</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>

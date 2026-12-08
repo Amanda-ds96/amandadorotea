@@ -1594,6 +1594,240 @@ img {
   fill: #6e3b3f;
 }
 
+/* Kunang Automated Intake & Triage Flowchart */
+.kunang-flow-board {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid rgba(20, 20, 20, 0.08);
+  padding: clamp(24px, 3vw, 40px) clamp(18px, 2.6vw, 34px);
+}
+
+.kunang-flow {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.kunang-flow-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 230px minmax(0, 1fr);
+  column-gap: 24px;
+  align-items: stretch;
+}
+
+.kunang-flow-center {
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+}
+
+.kunang-flow-node {
+  width: 100%;
+  background: #ffffff;
+  border: 1.35px solid #4d4743;
+  border-radius: 8px;
+  padding: 13px 16px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.35;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.kunang-flow-node--start {
+  background: #fdf2f3;
+  border-color: var(--accent);
+  color: var(--accent);
+  padding: 16px 20px;
+  font-size: 15px;
+}
+
+.kunang-flow-node--hub {
+  background: #fff6ea;
+  border-color: var(--accent);
+}
+
+.kunang-flow-arrow {
+  position: relative;
+  width: 1.5px;
+  flex: 1 0 30px;
+  min-height: 30px;
+  background: #6b645e;
+  margin: 0 auto;
+}
+
+.kunang-flow-arrow--tall {
+  min-height: 36px;
+}
+
+.kunang-flow-arrow::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -1px;
+  transform: translateX(-50%);
+  border-left: 4.5px solid transparent;
+  border-right: 4.5px solid transparent;
+  border-top: 6px solid #6b645e;
+}
+
+.kunang-flow-note {
+  grid-column: 3;
+  background: #fcfaf7;
+  border: 1px solid rgba(77, 71, 67, 0.16);
+  border-left: 3px solid var(--accent);
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  font-size: 12px;
+  line-height: 1.48;
+  color: #36322f;
+}
+
+.kunang-flow-note__title {
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+
+.kunang-flow-note__lead {
+  color: #4f4945;
+  margin-bottom: 4px;
+}
+
+.kunang-flow-note ul {
+  margin: 0;
+  padding-left: 16px;
+}
+
+.kunang-flow-note li + li {
+  margin-top: 2px;
+}
+
+.kunang-flow-note ul ul {
+  margin-top: 2px;
+  padding-left: 16px;
+}
+
+.kunang-flow-note__quote {
+  margin-top: 6px;
+  font-style: italic;
+  color: #5b4d49;
+}
+
+.kunang-flow-trunk {
+  width: 1.5px;
+  height: 22px;
+  background: #6b645e;
+  margin: 0 auto;
+}
+
+.kunang-branch-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.kunang-branch-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.kunang-branch-stem {
+  position: relative;
+  height: 24px;
+}
+
+.kunang-branch-stem::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1.5px;
+  transform: translateX(-50%);
+  background: #6b645e;
+}
+
+.kunang-branch-stem::after {
+  content: '';
+  position: absolute;
+  left: -8px;
+  right: -8px;
+  top: 0;
+  height: 1.5px;
+  background: #6b645e;
+}
+
+.kunang-branch-col:first-child .kunang-branch-stem::after {
+  left: 50%;
+}
+
+.kunang-branch-col:last-child .kunang-branch-stem::after {
+  right: 50%;
+}
+
+.kunang-branch-card {
+  position: relative;
+  background: #ffffff;
+  border: 1.35px solid #4d4743;
+  border-radius: 8px;
+  padding: 11px 12px;
+  text-align: center;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.kunang-branch-card::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -7px;
+  transform: translateX(-50%);
+  border-left: 4.5px solid transparent;
+  border-right: 4.5px solid transparent;
+  border-top: 6px solid #6b645e;
+}
+
+.kunang-branch-card--p1 {
+  background: #fdf2f3;
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.kunang-branch-card--p2 {
+  background: #fff7eb;
+  border-color: #b46924;
+  color: #8a4b12;
+}
+
+.kunang-branch-detail {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #36322f;
+}
+
+.kunang-branch-detail__title {
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 5px;
+}
+
+.kunang-branch-detail ul {
+  margin: 0;
+  padding-left: 16px;
+}
+
+.kunang-branch-detail li + li {
+  margin-top: 4px;
+}
+
 .cs-carousel__img {
   width: 100%;
   height: 100%;
@@ -1981,6 +2215,32 @@ img {
 @media (max-width: 960px) {
   .cs-gallery--3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kunang-flow-row {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 10px;
+  }
+
+  .kunang-flow-center,
+  .kunang-flow-note {
+    grid-column: 1;
+  }
+
+  .kunang-flow-center .kunang-flow-node {
+    max-width: 280px;
+  }
+
+  .kunang-flow-trunk,
+  .kunang-branch-stem,
+  .kunang-branch-card::before {
+    display: none;
+  }
+
+  .kunang-branch-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 16px;
+    gap: 16px;
   }
 
   .sky-hero {
