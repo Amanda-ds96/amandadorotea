@@ -7,43 +7,41 @@
   const skyHero = document.getElementById('sky-hero');
   const wingToggle = document.getElementById('wing-toggle');
 
-  if (!skyHero) return;
+  if (skyHero) {
+    const TRANSITION_DELAY_MS = 1800;
+    let timerId = null;
 
-  const TRANSITION_DELAY_MS = 1800;
-  let timerId = null;
-
-  function showStatement() {
-    skyHero.classList.add('is-story-ready');
-  }
-
-  function scheduleTransition() {
-    clearTimeout(timerId);
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (prefersReducedMotion) {
-      showStatement();
-      return;
+    function showStatement() {
+      skyHero.classList.add('is-story-ready');
     }
-    timerId = setTimeout(showStatement, TRANSITION_DELAY_MS);
-  }
 
-  // Initial timed transition from Desktop - 1 to Desktop - 3
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', scheduleTransition);
-  } else {
-    scheduleTransition();
-  }
-
-  // Clicking the wing mark toggles or replays the intro state
-  if (wingToggle) {
-    wingToggle.addEventListener('click', function () {
-      if (skyHero.classList.contains('is-story-ready')) {
-        skyHero.classList.remove('is-story-ready');
-        scheduleTransition();
-      } else {
-        clearTimeout(timerId);
+    function scheduleTransition() {
+      clearTimeout(timerId);
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReducedMotion) {
         showStatement();
+        return;
       }
-    });
+      timerId = setTimeout(showStatement, TRANSITION_DELAY_MS);
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', scheduleTransition);
+    } else {
+      scheduleTransition();
+    }
+
+    if (wingToggle) {
+      wingToggle.addEventListener('click', function () {
+        if (skyHero.classList.contains('is-story-ready')) {
+          skyHero.classList.remove('is-story-ready');
+          scheduleTransition();
+        } else {
+          clearTimeout(timerId);
+          showStatement();
+        }
+      });
+    }
   }
 
   // Bird click/tap toggle for touch devices (alongside CSS :hover)
@@ -72,4 +70,75 @@
       }
     });
   }
+
+  // Interactive Case Study Carousels
+  document.querySelectorAll('[data-carousel]').forEach(function (carousel) {
+    const track = carousel.querySelector('.cs-carousel__track');
+    const slides = Array.from(carousel.querySelectorAll('.cs-carousel__slide'));
+    const prevBtn = carousel.querySelector('[data-carousel-prev]');
+    const nextBtn = carousel.querySelector('[data-carousel-next]');
+    const dots = Array.from(carousel.querySelectorAll('.cs-carousel__dot'));
+    const counter = carousel.querySelector('[data-carousel-counter]');
+
+    if (!track || slides.length === 0) return;
+
+    let current = 0;
+
+    function goTo(index) {
+      current = (index + slides.length) % slides.length;
+      track.style.transform = 'translateX(-' + (current * 100) + '%)';
+      slides.forEach(function (slide, idx) {
+        slide.setAttribute('aria-hidden', idx === current ? 'false' : 'true');
+      });
+      dots.forEach(function (dot, idx) {
+        dot.classList.toggle('is-active', idx === current);
+        dot.setAttribute('aria-selected', idx === current ? 'true' : 'false');
+      });
+      if (counter) {
+        counter.textContent = (current + 1) + ' / ' + slides.length;
+      }
+    }
+
+    if (prevBtn) {
+      prevBtn.addEventListener('click', function () {
+        goTo(current - 1);
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener('click', function () {
+        goTo(current + 1);
+      });
+    }
+
+    dots.forEach(function (dot, idx) {
+      dot.addEventListener('click', function () {
+        goTo(idx);
+      });
+    });
+
+    carousel.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        goTo(current - 1);
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        goTo(current + 1);
+      }
+    });
+
+    // Touch swipe support
+    let touchStartX = 0;
+    track.addEventListener('touchstart', function (e) {
+      touchStartX = e.changedTouches[0].clientX;
+    }, { passive: true });
+    track.addEventListener('touchend', function (e) {
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(dx) > 40) {
+        goTo(dx < 0 ? current + 1 : current - 1);
+      }
+    }, { passive: true });
+
+    goTo(0);
+  });
 })();

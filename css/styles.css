@@ -1410,6 +1410,118 @@ img {
   font-weight: 500;
 }
 
+/* Interactive Case Study Carousel */
+.cs-carousel {
+  position: relative;
+}
+
+.cs-carousel__controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cs-carousel__counter {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  min-width: 44px;
+  text-align: center;
+}
+
+.cs-carousel__btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(140, 27, 35, 0.35);
+  background: var(--bg-cream);
+  color: var(--accent);
+  font-size: 20px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.cs-carousel__btn:hover {
+  background: var(--accent);
+  color: var(--bg-cream);
+  transform: scale(1.06);
+}
+
+.cs-carousel__viewport {
+  overflow: hidden;
+  border-radius: 20px;
+  background: #ffffff;
+  border: 1px solid rgba(20, 20, 20, 0.08);
+}
+
+.cs-carousel__track {
+  display: flex;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cs-carousel__slide {
+  flex: 0 0 100%;
+  width: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.cs-carousel__img-wrap {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  max-height: 520px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.cs-carousel__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cs-carousel__caption {
+  padding: 14px 20px;
+  background: rgba(255, 239, 221, 0.55);
+  border-top: 1px solid rgba(20, 20, 20, 0.06);
+  font-size: 15px;
+  color: var(--ink);
+  text-align: center;
+  font-weight: 500;
+}
+
+.cs-carousel__dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.cs-carousel__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 0;
+  padding: 0;
+  background: rgba(140, 27, 35, 0.25);
+  cursor: pointer;
+  transition: width 0.25s ease, background-color 0.25s ease;
+}
+
+.cs-carousel__dot.is-active {
+  width: 28px;
+  background: var(--accent);
+}
+
 /* Case Study Footer Navigation (Next Project) */
 .cs-next-bar {
   position: relative;
