@@ -922,6 +922,11 @@ img {
   box-shadow: 0 22px 48px rgba(0, 0, 0, 0.2);
 }
 
+.cs-device-frame--video {
+  max-width: 980px;
+  padding: clamp(10px, 1.2vw, 18px);
+}
+
 .cs-device-screen {
   position: relative;
   background: var(--placeholder);
@@ -1313,6 +1318,17 @@ img {
   height: auto;
   max-height: 520px;
   object-fit: cover;
+  display: block;
+}
+
+.cs-hero-photo--full {
+  max-width: 820px;
+  background: #14223d;
+}
+
+.cs-hero-photo--full img {
+  max-height: none;
+  object-fit: contain;
 }
 
 .cs-media-showcase {
