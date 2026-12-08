@@ -946,6 +946,46 @@ img {
   z-index: 2;
 }
 
+.cs-device-screen--video {
+  padding: 0;
+  aspect-ratio: 16 / 9;
+  background: #141414;
+}
+
+.cs-device-screen--video::after {
+  display: none;
+}
+
+.cs-device-video {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.cs-device-frame:has(+ .cs-device-caption) {
+  margin-bottom: 16px;
+}
+
+.cs-device-caption {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: clamp(40px, 5vw, 72px);
+  font-size: 14px;
+  color: var(--ink-muted);
+}
+
+.cs-device-caption a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .cs-device-ui-top {
   position: relative;
   z-index: 10;
