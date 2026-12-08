@@ -1603,19 +1603,19 @@ img {
 }
 
 .kunang-prog-node-green {
-  fill: #b4f5cd;
+  fill: #ffffff;
   stroke: #4d4743;
   stroke-width: 1.25;
 }
 
 .kunang-prog-node-pink {
-  fill: #fbc6c6;
+  fill: #fdf2f3;
   stroke: #8c1b23;
   stroke-width: 1.25;
 }
 
 .kunang-prog-node-gray {
-  fill: #e5e4e2;
+  fill: #f5f3f0;
   stroke: #4d4743;
   stroke-width: 1.25;
 }
