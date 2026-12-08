@@ -1516,12 +1516,12 @@ img {
 
 .cs-carousel__flow-wrap {
   width: 100%;
-  aspect-ratio: 1280 / 470;
+  aspect-ratio: 1280 / 460;
   background: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: clamp(18px, 2.2vw, 28px) clamp(54px, 5.2vw, 72px);
+  padding: clamp(22px, 3vw, 40px) clamp(62px, 6.8vw, 96px);
   overflow: hidden;
 }
 
