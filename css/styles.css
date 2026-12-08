@@ -1415,40 +1415,50 @@ img {
   position: relative;
 }
 
-.cs-carousel__controls {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-}
-
 .cs-carousel__counter {
   font-size: 13px;
   font-weight: 600;
   color: var(--ink-muted);
-  min-width: 44px;
-  text-align: center;
+  letter-spacing: 0.04em;
+}
+
+.cs-carousel__stage {
+  position: relative;
 }
 
 .cs-carousel__btn {
-  width: 38px;
-  height: 38px;
+  position: absolute;
+  top: calc(50% - 24px);
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   border: 1.5px solid rgba(140, 27, 35, 0.35);
-  background: var(--bg-cream);
+  background: rgba(255, 239, 221, 0.94);
   color: var(--accent);
-  font-size: 20px;
+  font-size: 24px;
   line-height: 1;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
+  z-index: 12;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
   transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.cs-carousel__btn--prev {
+  left: 14px;
+}
+
+.cs-carousel__btn--next {
+  right: 14px;
 }
 
 .cs-carousel__btn:hover {
   background: var(--accent);
   color: var(--bg-cream);
-  transform: scale(1.06);
+  transform: translateY(-50%) scale(1.06);
 }
 
 .cs-carousel__viewport {
@@ -1474,7 +1484,6 @@ img {
 .cs-carousel__img-wrap {
   width: 100%;
   aspect-ratio: 16 / 10;
-  max-height: 520px;
   background: #ffffff;
   display: flex;
   align-items: center;
