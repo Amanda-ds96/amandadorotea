@@ -1227,6 +1227,114 @@ img {
   color: var(--bg-cream);
 }
 
+/* Case Study Photo Showcase & Galleries */
+.cs-hero-photo {
+  position: relative;
+  z-index: 10;
+  max-width: 780px;
+  margin: 0 auto clamp(48px, 6vw, 84px);
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.16);
+  background: var(--bg-cream);
+}
+
+.cs-hero-photo img {
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: cover;
+}
+
+.cs-media-showcase {
+  position: relative;
+  z-index: 10;
+  max-width: 1085px;
+  margin: 0 auto clamp(48px, 5vw, 76px);
+  border-radius: clamp(24px, 3vw, 44px);
+  background: rgba(255, 255, 255, 0.72);
+  padding: clamp(20px, 2.8vw, 36px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.08);
+}
+
+.cs-crimson-zone .cs-media-showcase {
+  background: rgba(255, 239, 221, 0.94);
+}
+
+.cs-media-showcase__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.cs-media-showcase__title {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2vw, 30px);
+  color: var(--ink);
+  font-weight: 400;
+}
+
+.cs-media-showcase__tag {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(140, 27, 35, 0.1);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cs-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 24px);
+}
+
+.cs-gallery--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.cs-gallery--1 {
+  grid-template-columns: 1fr;
+}
+
+.cs-gallery__item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cs-gallery__img {
+  width: 100%;
+  height: clamp(210px, 24vw, 340px);
+  object-fit: cover;
+  border-radius: 18px;
+  background: var(--arch-fill);
+}
+
+.cs-gallery--1 .cs-gallery__img {
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+}
+
+.cs-gallery__img--contain {
+  object-fit: contain;
+  background: #ffffff;
+  padding: 8px;
+}
+
+.cs-gallery__caption {
+  font-size: 14px;
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
 /* Case Study Footer Navigation (Next Project) */
 .cs-next-bar {
   position: relative;
@@ -1364,14 +1472,44 @@ img {
   position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-end;
   border-radius: 220px 220px 24px 24px;
   background: var(--arch-fill);
-  box-shadow: inset 0px 10px 16px 6px rgba(0, 0, 0, 0.22);
-  padding: clamp(56px, 6vw, 84px) clamp(22px, 2.5vw, 32px) clamp(24px, 3vw, 34px);
-  min-height: 410px;
+  padding: clamp(200px, 22vw, 240px) clamp(22px, 2.5vw, 32px) clamp(24px, 3vw, 34px);
+  min-height: 440px;
   transition: transform 0.3s ease;
   overflow: hidden;
+}
+
+.project-arch-tile__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  pointer-events: none;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-arch-tile:hover .project-arch-tile__bg {
+  transform: scale(1.04);
+}
+
+.project-arch-tile::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0px 10px 16px 6px rgba(0, 0, 0, 0.22);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 239, 221, 0.04) 24%,
+    rgba(232, 226, 218, 0.86) 56%,
+    rgba(224, 218, 210, 0.96) 100%
+  );
+  pointer-events: none;
+  z-index: 2;
 }
 
 .project-arch-tile::after {
@@ -1379,11 +1517,11 @@ img {
   position: absolute;
   inset: 0;
   background-image: var(--grain-svg);
-  background-size: 200px 200px;
-  opacity: 0.2;
+  background-size: 180px 180px;
+  opacity: 0.18;
   mix-blend-mode: multiply;
   pointer-events: none;
-  z-index: 2;
+  z-index: 3;
 }
 
 .project-arch-tile:hover {
@@ -1436,7 +1574,37 @@ img {
   color: var(--accent);
 }
 
-/* About page two-column layout */
+/* About page portrait & two-column layout */
+.sub-about-hero {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+}
+
+.sub-about-hero .sub-title-block {
+  flex: 1 1 460px;
+}
+
+.about-portrait {
+  flex: 0 0 auto;
+  width: clamp(190px, 20vw, 270px);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid var(--accent);
+  box-shadow: 0 16px 36px rgba(140, 27, 35, 0.16);
+}
+
+.about-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
 .about-grid {
   position: relative;
   z-index: 10;
@@ -1510,6 +1678,10 @@ img {
    ========================================================================== */
 
 @media (max-width: 960px) {
+  .cs-gallery--3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .sky-hero {
     height: 72vh;
     min-height: 460px;
@@ -1579,6 +1751,11 @@ img {
 }
 
 @media (max-width: 600px) {
+  .cs-gallery,
+  .cs-gallery--3 {
+    grid-template-columns: 1fr;
+  }
+
   .kingfisher-card {
     left: 50%;
     top: auto;
