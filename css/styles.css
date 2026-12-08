@@ -1640,6 +1640,95 @@ img {
   font-family: var(--font-sans);
 }
 
+/* Kunang Visual Slot 1: Sticky-Note Synthesis Matrix (Slide 2) */
+.kunang-synth-wrap {
+  width: 100%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(20px, 2.5vw, 32px) clamp(58px, 6.2vw, 84px);
+}
+
+.kunang-synth-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+  align-items: stretch;
+}
+
+.kunang-synth-col-head-span {
+  grid-column: span 2;
+  display: flex;
+  justify-content: center;
+}
+
+.kunang-synth-col-head-span .kunang-sticky--head {
+  width: calc(50% - 5px);
+}
+
+.kunang-sticky {
+  position: relative;
+  border-radius: 3px;
+  padding: 10px 8px;
+  min-height: 104px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--font-sans);
+  line-height: 1.32;
+  color: #1f2b2a;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+.kunang-sticky--head {
+  background: #ffb374;
+  font-size: 15px;
+  font-weight: 600;
+  min-height: 92px;
+  margin-bottom: 6px;
+}
+
+.kunang-sticky--head-sm {
+  font-size: 13px;
+}
+
+.kunang-sticky--note {
+  background: #92e6dc;
+  font-size: 10.5px;
+  font-weight: 500;
+}
+
+.kunang-sticky--dense {
+  font-size: 9.2px;
+  line-height: 1.25;
+}
+
+.kunang-sticky--scoped {
+  padding-bottom: 26px;
+}
+
+.kunang-sticky__tag {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  width: 66px;
+  background: #fef49c;
+  color: #36301b;
+  font-size: 7.5px;
+  font-weight: 500;
+  line-height: 1.2;
+  padding: 5px 4px;
+  border-radius: 2px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.16);
+}
+
+.kunang-synth-blank {
+  min-height: 104px;
+}
+
 .kunang-flow {
   display: flex;
   flex-direction: column;

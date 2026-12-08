@@ -92,88 +92,194 @@
 
     <!-- Upper Cream Narrative Section -->
     <section class="cs-body" aria-label="Problem and discovery">
-      <div class="cs-media-showcase" aria-label="Current Bali Bersama Bisa helpline program workflow diagram">
+      <div class="cs-media-showcase cs-carousel" data-carousel tabindex="0" aria-label="Kunang research synthesis and problem scope carousel">
         <div class="cs-media-showcase__header">
           <div>
             <span class="cs-media-showcase__tag">Visual Slot 01 &middot; Bottleneck Synthesis</span>
             <h3 class="cs-media-showcase__title" style="margin-top: 8px;">Research Synthesis &amp; Current Helpline Workflow</h3>
           </div>
+          <span class="cs-carousel__counter" data-carousel-counter>1 / 2</span>
         </div>
 
-        <div class="kunang-flow-board">
-          <svg class="cs-flow-svg" viewBox="0 0 1190 455" role="img" aria-label="The Program flow diagram showing Client Demand via WhatsApp bottlenecked at Admin manual curating and scheduling, branching to Client attends Listener/Counselor referral and inform Admin, or Client absent looping back to Admin">
-            <defs>
-              <marker id="kunang-prog-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
-                <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#5c5550" />
-              </marker>
-              <filter id="kunang-sticky-shadow" x="-10%" y="-10%" width="125%" height="130%">
-                <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.12" />
-              </filter>
-            </defs>
+        <div class="cs-carousel__stage">
+          <button type="button" class="cs-carousel__btn cs-carousel__btn--prev" data-carousel-prev aria-label="Previous slide">&lsaquo;</button>
+          <button type="button" class="cs-carousel__btn cs-carousel__btn--next" data-carousel-next aria-label="Next slide">&rsaquo;</button>
 
-            <!-- Connectors -->
-            <line class="cs-flow-line" x1="102" y1="152" x2="102" y2="182" marker-end="url(#kunang-prog-arrow)" />
-            <line class="cs-flow-line" x1="102" y1="244" x2="102" y2="274" marker-end="url(#kunang-prog-arrow)" />
-            <line class="cs-flow-line" x1="180" y1="306" x2="220" y2="306" marker-end="url(#kunang-prog-arrow)" />
-            <line class="cs-flow-line" x1="378" y1="306" x2="418" y2="306" marker-end="url(#kunang-prog-arrow)" />
+          <div class="cs-carousel__viewport">
+            <div class="cs-carousel__track">
+              <!-- Slide 1: Program Flow -->
+              <figure class="cs-carousel__slide">
+                <div class="cs-carousel__flow-wrap">
+                  <svg class="cs-flow-svg" viewBox="0 0 1190 455" role="img" aria-label="The Program flow diagram showing Client Demand via WhatsApp bottlenecked at Admin manual curating and scheduling, branching to Client attends Listener/Counselor referral and inform Admin, or Client absent looping back to Admin">
+                    <defs>
+                      <marker id="kunang-prog-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+                        <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#5c5550" />
+                      </marker>
+                      <filter id="kunang-sticky-shadow" x="-10%" y="-10%" width="125%" height="130%">
+                        <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.12" />
+                      </filter>
+                    </defs>
 
-            <!-- Up branch from Gmeet link prepared -> Client attends -->
-            <path class="cs-flow-line" d="M 498 276 L 498 182 Q 498 174 506 174 L 620 174" marker-end="url(#kunang-prog-arrow)" />
-            <line class="cs-flow-line" x1="778" y1="174" x2="818" y2="174" marker-end="url(#kunang-prog-arrow)" />
-            <line class="cs-flow-line" x1="898" y1="204" x2="898" y2="274" marker-end="url(#kunang-prog-arrow)" />
-            <line class="cs-flow-line" x1="976" y1="306" x2="1014" y2="306" marker-end="url(#kunang-prog-arrow)" />
+                    <!-- Connectors -->
+                    <line class="cs-flow-line" x1="102" y1="152" x2="102" y2="182" marker-end="url(#kunang-prog-arrow)" />
+                    <line class="cs-flow-line" x1="102" y1="244" x2="102" y2="274" marker-end="url(#kunang-prog-arrow)" />
+                    <line class="cs-flow-line" x1="180" y1="306" x2="220" y2="306" marker-end="url(#kunang-prog-arrow)" />
+                    <line class="cs-flow-line" x1="378" y1="306" x2="418" y2="306" marker-end="url(#kunang-prog-arrow)" />
 
-            <!-- Down branch from Gmeet link prepared -> Client absent -> Loop back to Admin -->
-            <path class="cs-flow-line" d="M 498 336 L 498 370 Q 498 378 506 378 L 620 378" marker-end="url(#kunang-prog-arrow)" />
-            <path class="cs-flow-line" d="M 700 408 L 700 422 Q 700 430 692 430 L 110 430 Q 102 430 102 422 L 102 338" marker-end="url(#kunang-prog-arrow)" />
+                    <!-- Up branch from Gmeet link prepared -> Client attends -->
+                    <path class="cs-flow-line" d="M 498 276 L 498 182 Q 498 174 506 174 L 620 174" marker-end="url(#kunang-prog-arrow)" />
+                    <line class="cs-flow-line" x1="778" y1="174" x2="818" y2="174" marker-end="url(#kunang-prog-arrow)" />
+                    <line class="cs-flow-line" x1="898" y1="204" x2="898" y2="274" marker-end="url(#kunang-prog-arrow)" />
+                    <line class="cs-flow-line" x1="976" y1="306" x2="1014" y2="306" marker-end="url(#kunang-prog-arrow)" />
 
-            <!-- Sticky Note: The Program flow -->
-            <g filter="url(#kunang-sticky-shadow)">
-              <rect class="kunang-prog-sticky" x="236" y="22" width="118" height="112" rx="2" />
-              <text class="kunang-prog-sticky-label" x="295" y="59" text-anchor="middle">The</text>
-              <text class="kunang-prog-sticky-label" x="295" y="79" text-anchor="middle">Program</text>
-              <text class="kunang-prog-sticky-label" x="295" y="99" text-anchor="middle">flow</text>
-            </g>
+                    <!-- Down branch from Gmeet link prepared -> Client absent -> Loop back to Admin -->
+                    <path class="cs-flow-line" d="M 498 336 L 498 370 Q 498 378 506 378 L 620 378" marker-end="url(#kunang-prog-arrow)" />
+                    <path class="cs-flow-line" d="M 700 408 L 700 422 Q 700 430 692 430 L 110 430 Q 102 430 102 422 L 102 338" marker-end="url(#kunang-prog-arrow)" />
 
-            <!-- Column 1 Vertical Spine -->
-            <rect class="kunang-prog-node-green" x="24" y="92" width="156" height="60" rx="4" />
-            <text class="kunang-prog-label" x="102" y="126" text-anchor="middle">Client (Demand)</text>
+                    <!-- Sticky Note: The Program flow -->
+                    <g filter="url(#kunang-sticky-shadow)">
+                      <rect class="kunang-prog-sticky" x="236" y="22" width="118" height="112" rx="2" />
+                      <text class="kunang-prog-sticky-label" x="295" y="59" text-anchor="middle">The</text>
+                      <text class="kunang-prog-sticky-label" x="295" y="79" text-anchor="middle">Program</text>
+                      <text class="kunang-prog-sticky-label" x="295" y="99" text-anchor="middle">flow</text>
+                    </g>
 
-            <rect class="kunang-prog-node-green" x="24" y="184" width="156" height="60" rx="4" />
-            <text class="kunang-prog-label" x="102" y="218" text-anchor="middle">Whatsapp</text>
+                    <!-- Column 1 Vertical Spine -->
+                    <rect class="kunang-prog-node-green" x="24" y="92" width="156" height="60" rx="4" />
+                    <text class="kunang-prog-label" x="102" y="126" text-anchor="middle">Client (Demand)</text>
 
-            <rect class="kunang-prog-node-pink" x="24" y="276" width="156" height="60" rx="4" />
-            <text class="kunang-prog-label" x="102" y="310" text-anchor="middle">Admin</text>
+                    <rect class="kunang-prog-node-green" x="24" y="184" width="156" height="60" rx="4" />
+                    <text class="kunang-prog-label" x="102" y="218" text-anchor="middle">Whatsapp</text>
 
-            <!-- Col 2 & 3 Middle Horizontal -->
-            <rect class="kunang-prog-node-green" x="222" y="276" width="156" height="60" rx="4" />
-            <text class="kunang-prog-label" x="300" y="302" text-anchor="middle">Manual curating</text>
-            <text class="kunang-prog-label" x="300" y="319" text-anchor="middle">&amp; scheduling</text>
+                    <rect class="kunang-prog-node-pink" x="24" y="276" width="156" height="60" rx="4" />
+                    <text class="kunang-prog-label" x="102" y="310" text-anchor="middle">Admin</text>
 
-            <rect class="kunang-prog-node-green" x="420" y="276" width="156" height="60" rx="4" />
-            <text class="kunang-prog-label" x="498" y="302" text-anchor="middle">Gmeet link</text>
-            <text class="kunang-prog-label" x="498" y="319" text-anchor="middle">prepared</text>
+                    <!-- Col 2 & 3 Middle Horizontal -->
+                    <rect class="kunang-prog-node-green" x="222" y="276" width="156" height="60" rx="4" />
+                    <text class="kunang-prog-label" x="300" y="302" text-anchor="middle">Manual curating</text>
+                    <text class="kunang-prog-label" x="300" y="319" text-anchor="middle">&amp; scheduling</text>
 
-            <!-- Upper Branch (Client attends -> Counselor -> Referral -> Inform Admin) -->
-            <rect class="kunang-prog-node-green" x="622" y="144" width="156" height="60" rx="4" />
-            <text class="kunang-prog-label" x="700" y="178" text-anchor="middle">Client attends</text>
+                    <rect class="kunang-prog-node-green" x="420" y="276" width="156" height="60" rx="4" />
+                    <text class="kunang-prog-label" x="498" y="302" text-anchor="middle">Gmeet link</text>
+                    <text class="kunang-prog-label" x="498" y="319" text-anchor="middle">prepared</text>
 
-            <rect class="kunang-prog-node-green" x="820" y="144" width="156" height="60" rx="4" />
-            <text class="kunang-prog-label" x="898" y="170" text-anchor="middle">Listener</text>
-            <text class="kunang-prog-label" x="898" y="187" text-anchor="middle">/Counselor</text>
+                    <!-- Upper Branch (Client attends -> Counselor -> Referral -> Inform Admin) -->
+                    <rect class="kunang-prog-node-green" x="622" y="144" width="156" height="60" rx="4" />
+                    <text class="kunang-prog-label" x="700" y="178" text-anchor="middle">Client attends</text>
 
-            <rect class="kunang-prog-node-green" x="820" y="276" width="156" height="60" rx="4" />
-            <text class="kunang-prog-label" x="898" y="302" text-anchor="middle">Referral if</text>
-            <text class="kunang-prog-label" x="898" y="319" text-anchor="middle">needed</text>
+                    <rect class="kunang-prog-node-green" x="820" y="144" width="156" height="60" rx="4" />
+                    <text class="kunang-prog-label" x="898" y="170" text-anchor="middle">Listener</text>
+                    <text class="kunang-prog-label" x="898" y="187" text-anchor="middle">/Counselor</text>
 
-            <rect class="kunang-prog-node-gray" x="1016" y="276" width="156" height="60" rx="4" />
-            <text class="kunang-prog-label" x="1094" y="302" text-anchor="middle">Inform Admin</text>
-            <text class="kunang-prog-label" x="1094" y="319" text-anchor="middle">of the status</text>
+                    <rect class="kunang-prog-node-green" x="820" y="276" width="156" height="60" rx="4" />
+                    <text class="kunang-prog-label" x="898" y="302" text-anchor="middle">Referral if</text>
+                    <text class="kunang-prog-label" x="898" y="319" text-anchor="middle">needed</text>
 
-            <!-- Lower Branch (Client absent -> Loops back to Admin) -->
-            <rect class="kunang-prog-node-pink" x="622" y="348" width="156" height="60" rx="4" />
-            <text class="kunang-prog-label" x="700" y="382" text-anchor="middle">Client absent</text>
-          </svg>
+                    <rect class="kunang-prog-node-gray" x="1016" y="276" width="156" height="60" rx="4" />
+                    <text class="kunang-prog-label" x="1094" y="302" text-anchor="middle">Inform Admin</text>
+                    <text class="kunang-prog-label" x="1094" y="319" text-anchor="middle">of the status</text>
+
+                    <!-- Lower Branch (Client absent -> Loops back to Admin) -->
+                    <rect class="kunang-prog-node-pink" x="622" y="348" width="156" height="60" rx="4" />
+                    <text class="kunang-prog-label" x="700" y="382" text-anchor="middle">Client absent</text>
+                  </svg>
+                </div>
+                <figcaption class="cs-carousel__caption">Current helpline program flow highlighting the Admin bottleneck and client no-show loop</figcaption>
+              </figure>
+
+              <!-- Slide 2: Problem, Cause, Intervention, How & Why Synthesis Matrix -->
+              <figure class="cs-carousel__slide">
+                <div class="kunang-synth-wrap" role="region" aria-label="Problem, Cause, What Intervention, How, and Why synthesis board">
+                  <div class="kunang-synth-grid">
+                    <!-- Column Headers -->
+                    <div class="kunang-sticky kunang-sticky--head">Problem</div>
+                    <div class="kunang-sticky kunang-sticky--head">Cause</div>
+                    <div class="kunang-sticky kunang-sticky--head kunang-sticky--head-sm">What Intervention?</div>
+                    <div class="kunang-synth-col-head-span">
+                      <div class="kunang-sticky kunang-sticky--head">How?</div>
+                    </div>
+                    <div class="kunang-synth-col-head-span">
+                      <div class="kunang-sticky kunang-sticky--head">Why?</div>
+                    </div>
+
+                    <!-- Row 1: Scope & Regional Focus -->
+                    <div class="kunang-sticky kunang-sticky--note">
+                      High demand, not enough manpower support
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note">
+                      Incoming demand from all over Indonesia
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note kunang-sticky--scoped">
+                      Scoping down to just Bali region
+                      <span class="kunang-sticky__tag">But their website says &#8220;nation wide&#8221;</span>
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note">
+                      All clients are required to fill a form containing where their current location is at.
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note">
+                      Once detected that they are from outside of Bali region, they are sent an automated referral message
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note kunang-sticky--dense">
+                      BBB is located in Bali and their most effective intervention is their outpatient program located in Dalung
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note kunang-sticky--dense">
+                      According to the Indonesian Suicide Prevention Association, Bali has one of the highest suicide rate at 3.0 to 6.7 per 100.000 residents.
+                    </div>
+
+                    <!-- Row 2: Suicide / Self-Harm Crisis Triage -->
+                    <div class="kunang-sticky kunang-sticky--note kunang-sticky--dense">
+                      Unable to assist with suicide prevention due to lack of infrastructure integration
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note">
+                      Misconception of the public and prior product positioning
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note">
+                      Immediate referral to the nearest Emergency care
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note kunang-sticky--dense">
+                      All clients are required to fill a mental health questionnaire to determine their well being
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note kunang-sticky--dense">
+                      Once they are detected to be at risk of suicide or self-harm, automated message will be sent immediately to inform them to take themselves to emergency care
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note">
+                      BBB can only provide mental &amp; emotional support
+                    </div>
+                    <div class="kunang-synth-blank" aria-hidden="true"></div>
+
+                    <!-- Row 3: Volunteer Handover & Tracing -->
+                    <div class="kunang-sticky kunang-sticky--note kunang-sticky--dense">
+                      Volunteers unable to keep up with messages handled by different people
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note">
+                      Unstructured handover reducing quality of service
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note">
+                      Short notes on the client&#8217;s previous interaction
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note">
+                      A customizable client profile
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note">
+                      Write short notes, volunteer assignment
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note kunang-sticky--dense">
+                      By having notes field, whoever was handling the client can provide a short summary/report of the conversation
+                    </div>
+                    <div class="kunang-sticky kunang-sticky--note kunang-sticky--dense">
+                      Having clients assigned to a volunteer helps with tracing and continuous client&#8217;s care
+                    </div>
+                  </div>
+                </div>
+                <figcaption class="cs-carousel__caption">Problem-to-intervention synthesis scoping Bali support, crisis referrals, and volunteer handover</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="cs-carousel__dots" role="tablist" aria-label="Choose slide">
+          <button type="button" class="cs-carousel__dot is-active" role="tab" aria-label="Slide 1: Program flow" aria-selected="true"></button>
+          <button type="button" class="cs-carousel__dot" role="tab" aria-label="Slide 2: Problem, scope, and intervention synthesis" aria-selected="false"></button>
         </div>
       </div>
 
