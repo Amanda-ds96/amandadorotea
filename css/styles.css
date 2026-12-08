@@ -1502,6 +1502,7 @@ img {
   margin: 0;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
 }
 
 .cs-carousel__img-wrap {
@@ -1531,6 +1532,7 @@ img {
 
 .cs-carousel__flow-wrap {
   width: 100%;
+  flex: 1;
   aspect-ratio: 1280 / 460;
   background: #ffffff;
   display: flex;
@@ -1538,6 +1540,16 @@ img {
   justify-content: center;
   padding: clamp(22px, 3vw, 40px) clamp(62px, 6.8vw, 96px);
   overflow: hidden;
+}
+
+.cs-carousel__flow-wrap--kunang {
+  aspect-ratio: auto;
+  padding: clamp(18px, 2.2vw, 28px) clamp(58px, 6vw, 76px);
+}
+
+.cs-carousel__flow-wrap--kunang .cs-flow-svg {
+  width: 100%;
+  height: auto;
 }
 
 .cs-flow-svg {
@@ -1627,7 +1639,7 @@ img {
 }
 
 .kunang-prog-label {
-  font-size: 13.5px;
+  font-size: 14.5px;
   font-weight: 600;
   fill: #24211f;
   font-family: var(--font-sans);
@@ -1643,6 +1655,7 @@ img {
 /* Kunang Visual Slot 1: Sticky-Note Synthesis Matrix (Slide 2) */
 .kunang-synth-wrap {
   width: 100%;
+  flex: 1;
   background: #ffffff;
   display: flex;
   align-items: center;
